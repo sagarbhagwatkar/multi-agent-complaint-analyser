@@ -1,0 +1,8 @@
+Complaint ID: 1008
+Customer Name: Fatima Sheikh
+Region: Australian Capital Territory
+Date: 2025-12-10
+Product: Broadband Internet
+Issue: Installation delay
+Amount: 0
+Details: I applied for a new broadband connection and was promised installation within 3 days. It has been over two weeks and there is no update. I have already paid the installation charges. Very disappointed with the service.

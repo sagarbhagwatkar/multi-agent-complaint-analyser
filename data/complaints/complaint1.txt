@@ -1,0 +1,8 @@
+Complaint ID: 1001
+Customer Name: John Doe
+Region: New South Wales
+Date: 2025-10-01
+Product: Mobile Postpaid
+Issue: Network coverage
+Amount: 1200
+Details: I have been facing poor network coverage in my area for the last two weeks. Calls drop frequently and data speed is very slow. Please resolve this issue as soon as possible.

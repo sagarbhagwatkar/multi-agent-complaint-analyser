@@ -1,0 +1,8 @@
+Complaint ID: 1003
+Customer Name: Ahmed Khan
+Region: Queensland
+Date: 2025-10-18
+Product: Prepaid SIM
+Issue: Balance deducted without usage
+Amount: 50
+Details: My prepaid balance was deducted for a service I never used. Kindly investigate and refund.

@@ -1,0 +1,16 @@
+Customer Support Ticket
+ID#: COMP-2023-002
+Reported By: Sarah Johnson
+Product Type: Smart Home Security System
+Date Submitted: 2023-10-17
+
+Description of Issue:
+The security system has been sending false alerts multiple times per day for the past week. This has resulted in unnecessary police dispatches and potential fines from local authorities. The system claims to detect motion when there is none.
+
+Cost of System: $549.00
+
+Additional Notes:
+- System was installed professionally 3 months ago
+- Latest firmware is installed
+- All sensors have been cleaned and checked
+- False alerts occur mainly at night

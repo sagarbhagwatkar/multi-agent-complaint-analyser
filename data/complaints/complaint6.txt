@@ -1,0 +1,8 @@
+Complaint ID: 1006
+Customer Name: Meera Joshi
+Region: Tasmania
+Date: 2025-11-15
+Product: DTH TV
+Issue: Channel subscription not activated
+Amount: 350
+Details: I paid for a new sports channel pack but it was never activated on my DTH connection. The amount was deducted from my account. Customer support keeps asking me to wait for 24 hours but nothing happens.

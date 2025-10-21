@@ -1,0 +1,8 @@
+Complaint ID: 1005
+Customer Name: Rajesh Kumar
+Region: South Australia
+Date: 2025-10-18
+Product: Broadband Internet
+Issue: Slow internet speed
+Amount: 0
+Details: Despite subscribing to a 100 Mbps plan, my internet speed rarely exceeds 10 Mbps. Multiple complaints to the service provider have not resolved the issue. I am paying for a service I am not receiving.

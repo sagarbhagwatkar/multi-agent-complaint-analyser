@@ -1,0 +1,17 @@
+Complaint Report
+Filed: 2023-10-19
+
+Customer Details:
+Name: Emily Wilson
+Account: #EW789012
+
+Product Information:
+Item: Wireless Earbuds Pro
+Purchase Date: 2023-09-01
+Price: $199.99
+
+Issue Description:
+One earbud stopped working completely after just 6 weeks of normal use. The right earbud produces no sound at all, while the left one works fine. The charging case shows that both earbuds are properly connected. I've already tried resetting them multiple times and updating the firmware as suggested in the troubleshooting guide.
+
+Warranty Status: Still under 90-day warranty
+Previous Contact: Spoke with chat support on 10/15/2023 but no resolution provided

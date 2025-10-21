@@ -1,0 +1,62 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv-uv/
+venv/
+env/
+.python-version
+
+# Environment files
+.env
+.env.*
+
+# Build artifacts
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# Test and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+hmlcov/
+htmlcov/
+coverage.xml
+nosetests.xml
+junit.xml
+
+# Type checker / linters caches
+.mypy_cache/
+.pytype/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Streamlit local state/config
+.streamlit/
+
+# Project outputs
+outputs/

@@ -1,0 +1,8 @@
+Complaint ID: 1009
+Customer Name: Rajeev Menon
+Region: Queensland
+Date: 2025-10-17
+Product: Mobile Prepaid
+Issue: Recharge not credited
+Amount: 299
+Details: I recharged my mobile number with Rs. 299 using the app, but the balance has not been updated. The amount was deducted from my bank account. Customer care is not responding to my emails.

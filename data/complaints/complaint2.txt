@@ -1,0 +1,8 @@
+Complaint ID: 1002
+Customer Name: Jane Smith
+Region: Victoria
+Date: 2025-11-02
+Product: Broadband Internet
+Issue: Billing error
+Amount: 850
+Details: I was charged twice for my broadband bill this month. The customer care is not responding to my emails. Kindly refund the extra amount charged.

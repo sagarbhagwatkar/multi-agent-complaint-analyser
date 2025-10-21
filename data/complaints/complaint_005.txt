@@ -1,0 +1,17 @@
+Technical Support Complaint
+Ticket: COMP-2023-005
+Submitted by: David Martinez
+Service: Cloud Storage Plan
+Submission Time: 2023-10-20
+
+Critical Issue: Complete data loss after system upgrade. Unable to access any of my business files stored in the cloud. This has severely impacted our operations as we cannot access critical client documents.
+
+Subscription Level: Business Pro ($29.99/month)
+Duration of Issue: 48 hours and ongoing
+
+Impact:
+- Unable to access 500GB of business data
+- Missed client deadlines
+- Potential contract violations
+
+Resolution Expected: Immediate data recovery and compensation for business interruption

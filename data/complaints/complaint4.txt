@@ -1,0 +1,8 @@
+Complaint ID: 1004
+Customer Name: Sunita Patel
+Region: Western Australia
+Date: 2025-11-10
+Product: Mobile Prepaid
+Issue: SIM card blocked without notice
+Amount: 0
+Details: My SIM card was suddenly blocked and I was unable to make or receive calls for two days. Customer care could not provide a clear reason. This caused me a lot of inconvenience and missed important work calls.

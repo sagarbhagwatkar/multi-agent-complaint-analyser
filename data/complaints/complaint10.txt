@@ -1,0 +1,8 @@
+Complaint ID: 1010
+Customer Name: Priya Deshmukh
+Region: Victoria
+Date: 2025-10-18
+Product: Postpaid Mobile
+Issue: Network outage
+Amount: 0
+Details: There has been a complete network outage in my area for the last 24 hours. I am unable to make or receive calls, and mobile data is not working. This is causing major inconvenience as I work from home.

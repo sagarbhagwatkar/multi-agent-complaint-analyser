@@ -1,0 +1,8 @@
+Complaint ID: COMP-2023-001
+Customer Name: John Smith
+Date: 2023-10-15
+Product: Laptop XPS 13
+Issue: Device arrived with a cracked screen and damaged packaging. The laptop appears to have been mishandled during shipping. When powered on, the screen shows significant display artifacts and dead pixels.
+Amount: $1,299.99
+
+I request a replacement unit or full refund. I have photos of the damage available if needed.

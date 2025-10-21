@@ -1,0 +1,8 @@
+Complaint ID: 1007
+Customer Name: Anil Verma
+Region: Northern Territory
+Date: 2025-12-01
+Product: Mobile Postpaid
+Issue: Incorrect bill amount
+Amount: 900
+Details: My latest mobile bill includes charges for international calls I never made. I have been a loyal customer for years and have never faced such issues before. Please investigate and correct my bill.
